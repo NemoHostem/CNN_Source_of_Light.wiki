@@ -55,3 +55,4 @@ Releases are listed over here with most important tasks.
 * Created a filtered dataset, which masks images with color intensities
 * Created a script, which loads existing model
 * Created a visualization part for testing, which visualizes ground truth and estimated value
+* Created a grayscale image dataset from given images
