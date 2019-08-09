@@ -56,3 +56,25 @@ Releases are listed over here with most important tasks.
 * Created a script, which loads existing model
 * Created a visualization part for testing, which visualizes ground truth and estimated value
 * Created a grayscale image dataset from given images
+
+## Sprint 5 (9.8.2019)
+### Plan
+* Test grayscale models with pass photos
+* Test grayscale models with twisted faces
+* Create a couple of greyscale models with different parameters
+* Modify parameters to improve performance
+* Write a short report about things tried
+* Write about data creation part
+### Outcome
+* Tested out and visualized grayscale and RBG networks
+* Created a few new grayscale models and improved performance a bit
+* Created a test_CNN.py file for large-scale testing
+* Created read_pgm_files.py for making Yale (.pgm) dataset readable
+
+## Sprint 6 (23.8.2019)
+### Plan
+* Finalize the code by commenting and creating instructions
+* Create a Powerpoint about subject
+* Write a short report about things tried
+* Write about data creation part
+### Outcome
