@@ -10,4 +10,12 @@
 
 ## Outcome
 
-* TODO
+* Tested out and visualized grayscale and RBG networks
+* Created a few new grayscale models and improved performance a bit
+* Created a test_CNN.py file for large-scale testing
+* Created read_pgm_files.py for making Yale (.pgm) dataset readable
+
+## Not completed
+
+* Write a short report about things tried
+* Write about data creation part
