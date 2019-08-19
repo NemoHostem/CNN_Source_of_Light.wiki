@@ -78,3 +78,8 @@ Releases are listed over here with most important tasks.
 * Write a short report about things tried
 * Write about data creation part
 ### Outcome
+* Commented most important code blocks and removed redundant code
+* Created instructions and Powerpoint to summarize the subject
+* Wrote a report about things tried in the past and possibilities of future
+* Wrote about data creation and Keras CNN part (those are not yet in thesis)
+* Created a predict tool for only predicting estimated angle
